@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>(function(){var t;try{t=localStorage.getItem("audito-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Audito: find SEO and AI search issues, then fix them</title>
   <meta name="description" content="Audit any page for SEO, AI search and content trust in a side panel, then copy the fix as code or an AI prompt. Runs 100% in your browser.">
@@ -25,7 +26,7 @@
     "@type": "SoftwareApplication",
     "name": "Audito",
     "applicationCategory": "BrowserApplication",
-    "operatingSystem": "Chrome, Microsoft Edge",
+    "operatingSystem": "Chrome, Microsoft Edge, Brave and other Chromium-based browsers",
     "description": "Audito audits any page for SEO, AI search and content trust in a side panel, then gives you the fix as code, an AI prompt or an editing note. Runs 100% in your browser.",
     "url": "https://anindyabanerjee13-eng.github.io/Audito/",
     "image": "https://anindyabanerjee13-eng.github.io/Audito/assets/audito-icon-512.png",
@@ -56,7 +57,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="./" aria-label="Audito home"><img src="assets/audito-lockup-on-light.svg" alt="Audito" width="128" height="34"></a>
+    <a class="logo" href="./" aria-label="Audito home"><img class="logo-light" src="assets/audito-lockup-on-light.svg" alt="Audito" width="128" height="34"><img class="logo-dark" src="assets/audito-lockup-on-dark.svg" alt="Audito" width="128" height="34"></a>
     <nav class="nav" aria-label="Main">
       <a href="#how">How it works</a>
       <a href="#features">Features</a>
@@ -64,6 +65,7 @@
       <a href="#faq">FAQ</a>
       <a href="about/">About</a>
       <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Add to Chrome</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
     </nav>
   </div>
 </header>
@@ -73,13 +75,13 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <h1>Find what's holding your page back. Then fix it.</h1>
+        <h1>Find what's holding your page back. <span class="mark">Then fix it.</span></h1>
         <p class="lede">Other SEO extensions show you what's on the page. Audito tells you what to fix, in what order, and hands you the fix.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Add to Chrome, it's free</a>
           <a class="btn btn-secondary" href="#how">See how it works</a>
         </div>
-        <p class="fine">An SEO and AI search audit for Chrome and Edge. Every check runs in your browser. Pro is $15 once.</p>
+        <p class="fine">An SEO and AI search audit for Chrome, Edge, Brave and other Chromium-based browsers. Every check runs in your browser. Pro is $15 once.</p>
       </div>
 
       <div class="hero-art grid-bg">
@@ -97,7 +99,7 @@
               <div class="sk w40"></div>
             </div>
             <div class="mock-panel" aria-hidden="true">
-              <div class="panel-head"><img src="assets/audito-lockup-on-light.svg" alt="" width="68" height="18"><span class="muted">Site</span></div>
+              <div class="panel-head"><span><img class="logo-light" src="assets/audito-lockup-on-light.svg" alt="" width="68" height="18"><img class="logo-dark" src="assets/audito-lockup-on-dark.svg" alt="" width="68" height="18"></span><span class="muted">Site</span></div>
               <div class="score">
                 <div class="dial" style="--p:58"><b>58</b></div>
                 <div><strong>Needs work</strong><small>3 fixes matter most</small></div>
@@ -162,7 +164,7 @@
         </ol>
         <div class="cta">
           <a class="btn btn-light" href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Add Audito to Chrome</a>
-          <span>Free, works in Chrome and Microsoft Edge.</span>
+          <span>Free. Works in Chrome, Edge, Brave and other Chromium-based browsers.</span>
         </div>
       </div>
     </div>
@@ -174,18 +176,27 @@
         <h2>Your page looks great. Can Google see it?</h2>
         <p>Sites built with React, Lovable, Bolt, v0 or Replit often send crawlers an almost empty page and fill it in later with JavaScript. Audito downloads the raw HTML and puts it next to the page you see, so you know in one click.</p>
       </div>
-      <div class="compare">
+      <div class="compare" data-animate role="img" aria-label="Animation: after JavaScript runs, the page you see fills with 812 words, but the raw HTML that crawlers get stays almost empty with 12 words, and Audito flags that crawlers see an almost empty page">
         <figure>
-          <div class="page-sketch empty"><code>&lt;div id="root"&gt;&lt;/div&gt;</code></div>
+          <div class="page-sketch empty">
+            <div class="ps-label"><span>Raw HTML</span><span class="ps-count">12 words</span></div>
+            <span class="scan" aria-hidden="true"></span>
+            <div class="ps-empty"><code>&lt;div id="root"&gt;&lt;/div&gt;</code></div>
+          </div>
           <figcaption><strong>Raw HTML.</strong> What some crawlers get before any JavaScript runs.</figcaption>
         </figure>
         <figure>
           <div class="page-sketch" aria-hidden="true">
-            <div class="sk h"></div><div class="sk w80"></div><div class="sk w60"></div>
-            <div class="sk img"></div><div class="sk"></div><div class="sk w40"></div>
+            <div class="ps-label"><span>After JavaScript</span><span class="ps-count count-swap"><span class="count-on">812 words</span><span class="count-off">0 words</span></span></div>
+            <div class="js-bar"><i></i></div>
+            <div class="fill" style="display:flex;flex-direction:column;gap:9px">
+              <div class="sk h"></div><div class="sk w80"></div><div class="sk w60"></div>
+              <div class="sk img" style="height:64px"></div><div class="sk"></div><div class="sk w40"></div>
+            </div>
           </div>
           <figcaption><strong>After JavaScript.</strong> What you see in your browser.</figcaption>
         </figure>
+        <div class="verdict" aria-hidden="true"><span class="dot"></span><strong>Crawlers see an almost empty page</strong><span class="muted">12 words in the raw HTML, 812 after JavaScript</span><span class="copy-fix">Copy fix</span></div>
       </div>
     </div>
   </section>
@@ -214,16 +225,19 @@
       </div>
       <div class="trio">
         <div>
+          <div class="look-tile lt-blueprint" aria-hidden="true"><div class="lt-dial"><b>86</b></div><div class="lt-lines"><i></i><i></i><i></i></div></div>
           <h3>I build sites and apps</h3>
           <p>Plain English, no jargon. Fixes come as code snippets or a prompt to paste into Lovable, Bolt, v0, Cursor or your own editor.</p>
           <span class="look">Opens in the Blueprint look</span>
         </div>
         <div>
+          <div class="look-tile lt-inspection" aria-hidden="true"><div class="lt-tag"><b>86</b></div><div class="lt-lines"><i></i><i></i><i></i></div></div>
           <h3>I do SEO</h3>
           <p>Technical wording and recommendations, plus client-ready PDF reports with your own name or logo on Pro.</p>
           <span class="look">Opens in the Inspection look</span>
         </div>
         <div>
+          <div class="look-tile lt-highlighter" aria-hidden="true"><div class="lt-hl">86</div><div class="lt-lines"><i></i><i></i><i></i></div></div>
           <h3>I write content</h3>
           <p>Editing suggestions for your articles and drafts, with the content trust check front and centre.</p>
           <span class="look">Opens in the Highlighter look</span>
@@ -296,7 +310,21 @@
         </details>
         <details>
           <summary>Is it based on Google's guidance?</summary>
-          <p>Audito's checks follow Google's published Search documentation, last reviewed in December 2026, and the sources are listed in Settings. Google doesn't publish what each core update changes, so Audito doesn't claim to match any specific update.</p>
+          <p>Yes. Audito's checks follow Google's published Search documentation, last reviewed in December 2026. Google doesn't publish what each core update changes, so Audito doesn't claim to match any specific update. These are the sources, also listed inside Audito's Settings:</p>
+          <ul class="sources">
+            <li><a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">Creating helpful, reliable, people-first content</a>: content trust and readability</li>
+            <li><a href="https://developers.google.com/search/docs/fundamentals/using-gen-ai-content" rel="noopener">Using generative AI content</a>: placeholder metadata, structured data that matches the page</li>
+            <li><a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener">Spam policies for Google web search</a>: hidden links, keyword stuffing</li>
+            <li><a href="https://developers.google.com/search/docs/appearance/core-web-vitals" rel="noopener">Understanding Core Web Vitals</a>: speed</li>
+            <li><a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies" rel="noopener">General structured data guidelines</a>: structured data</li>
+            <li><a href="https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics" rel="noopener">Understand JavaScript SEO basics</a>: what crawlers see</li>
+            <li><a href="https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag" rel="noopener">Robots meta tag and X-Robots-Tag</a>: noindex checks</li>
+            <li><a href="https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf" rel="noopener">Search Quality Rater Guidelines (PDF)</a>: who's behind it; money, health and legal topics</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Which browsers does Audito work in?</summary>
+          <p>Chrome, Microsoft Edge, Brave and other Chromium-based browsers that support extension side panels. Install it from the Chrome Web Store. Opera and Arc don't support the side panel Audito opens in, so it won't work there yet.</p>
         </details>
         <details>
           <summary>Does it work in other languages?</summary>
@@ -323,5 +351,6 @@
     </nav>
   </div>
 </footer>
+<script src="assets/theme.js" defer></script>
 </body>
 </html>
