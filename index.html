@@ -58,8 +58,8 @@
   <div class="wrap">
     <a class="logo" href="./" aria-label="Audito home"><img src="assets/audito-lockup-on-light.svg" alt="Audito" width="128" height="34"></a>
     <nav class="nav" aria-label="Main">
-      <a href="#features">Features</a>
       <a href="#how">How it works</a>
+      <a href="#features">Features</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="about/">About</a>
@@ -70,43 +70,99 @@
 
 <main id="main">
 
-  <section class="hero grid-bg">
+  <section class="hero">
     <div class="wrap">
       <div>
-        <p class="eyebrow">SEO and AI search audit for Chrome and Edge</p>
         <h1>Find what's holding your page back. Then fix it.</h1>
         <p class="lede">Other SEO extensions show you what's on the page. Audito tells you what to fix, in what order, and hands you the fix.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Add to Chrome, it's free</a>
           <a class="btn btn-secondary" href="#how">See how it works</a>
         </div>
-        <p class="fine">Works in Chrome and Microsoft Edge. Every check runs in your browser. Pro is $15 once.</p>
+        <p class="fine">An SEO and AI search audit for Chrome and Edge. Every check runs in your browser. Pro is $15 once.</p>
       </div>
 
-      <div class="mock brackets" role="img" aria-label="Audito's side panel next to a web page, showing a score of 58 and a flagged issue outlined on the page">
-        <div class="mock-bar"><i></i><i></i><i></i><span>yourproduct.com</span></div>
-        <div class="mock-body">
-          <div class="mock-page" aria-hidden="true">
-            <div class="sk h"></div>
-            <div class="sk w80 flag"></div>
-            <span class="flag-tag">1 of 3</span>
-            <div class="sk w60"></div>
-            <div class="sk img"></div>
-            <div class="sk"></div>
-            <div class="sk w80"></div>
-            <div class="sk w40"></div>
-          </div>
-          <div class="mock-panel" aria-hidden="true">
-            <div class="panel-head"><img src="assets/audito-lockup-on-light.svg" alt="" width="68" height="18"><span class="muted">Site</span></div>
-            <div class="score">
-              <div class="dial" style="--p:58"><b>58</b></div>
-              <div><strong>Needs work</strong><small>3 fixes matter most</small></div>
+      <div class="hero-art grid-bg">
+        <div class="mock brackets" role="img" aria-label="Audito's side panel next to a web page, showing a score of 58 and a flagged issue outlined on the page">
+          <div class="mock-bar"><i></i><i></i><i></i><span>yourproduct.com</span></div>
+          <div class="mock-body">
+            <div class="mock-page" aria-hidden="true">
+              <div class="sk h"></div>
+              <div class="sk w80 flag"></div>
+              <span class="flag-tag">1 of 3</span>
+              <div class="sk w60"></div>
+              <div class="sk img"></div>
+              <div class="sk"></div>
+              <div class="sk w80"></div>
+              <div class="sk w40"></div>
             </div>
-            <div class="issue active"><span class="dot bad"></span><div><strong>Crawlers see an almost empty page</strong><br><span class="copy-fix">Copy fix</span></div></div>
-            <div class="issue"><span class="dot bad"></span><div>Title still has placeholder text</div></div>
-            <div class="issue"><span class="dot ok"></span><div>Statistic with no source</div></div>
-            <div class="issue"><span class="dot good"></span><div>AI search crawlers can reach this site</div></div>
+            <div class="mock-panel" aria-hidden="true">
+              <div class="panel-head"><img src="assets/audito-lockup-on-light.svg" alt="" width="68" height="18"><span class="muted">Site</span></div>
+              <div class="score">
+                <div class="dial" style="--p:58"><b>58</b></div>
+                <div><strong>Needs work</strong><small>3 fixes matter most</small></div>
+              </div>
+              <div class="issue active"><span class="dot bad"></span><div><strong>Crawlers see an almost empty page</strong><br><span class="copy-fix">Copy fix</span></div></div>
+              <div class="issue"><span class="dot bad"></span><div>Title still has placeholder text</div></div>
+              <div class="issue"><span class="dot ok"></span><div>Statistic with no source</div></div>
+              <div class="issue"><span class="dot good"></span><div>AI search crawlers can reach this site</div></div>
+            </div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>How it works: four clicks from problem to fix</h2>
+        <p>No account, no setup, no report to dig through. Audito sits next to the page you're on and walks you from the problem to the fix.</p>
+      </div>
+      <div class="sheet brackets">
+        <ol class="how-steps">
+          <li>
+            <span class="node" aria-hidden="true"></span>
+            <div class="vis" aria-hidden="true">
+              <div class="vis-toolbar"><i></i><i></i><img src="assets/audito-icon.svg" alt=""></div>
+              <div class="ln w50"></div><div class="ln w35"></div><div class="ln w35"></div>
+              <div class="vis-panel"><div class="ln"></div><div class="ln w70"></div><div class="ln w50"></div></div>
+            </div>
+            <h3>Open the side panel</h3>
+            <p>Click the Audito icon. The panel opens next to the page and follows the tab you're on.</p>
+          </li>
+          <li>
+            <span class="node" aria-hidden="true"></span>
+            <div class="vis" aria-hidden="true">
+              <div class="vis-dial"><div class="dial" style="--p:58"><b>58</b></div><div style="flex:1"><div class="ln w70"></div><div class="ln w50"></div></div></div>
+              <div style="margin-top:12px"><div class="ln"></div><div class="ln w70"></div></div>
+            </div>
+            <h3>Run the audit</h3>
+            <p>One click gives you a single score, with the fixes that matter most at the top.</p>
+          </li>
+          <li>
+            <span class="node" aria-hidden="true"></span>
+            <div class="vis" aria-hidden="true">
+              <div class="ln w50"></div>
+              <div class="ln w70 vis-flag" style="margin:12px 0"></div>
+              <div class="ln w35"></div>
+              <span class="vis-chip">Copy fix</span>
+            </div>
+            <h3>Find it, then copy the fix</h3>
+            <p>Click an issue to see it outlined on the page. Copy the fix as code, an AI prompt or an editing note.</p>
+          </li>
+          <li>
+            <span class="node" aria-hidden="true"></span>
+            <div class="vis" aria-hidden="true" style="display:flex;align-items:center;justify-content:center">
+              <div class="vis-jump"><span class="from">58</span><svg width="28" height="12" viewBox="0 0 28 12" fill="none" stroke="#fff" stroke-width="1.5"><path d="M0 6h25M20 1l5 5-5 5"/></svg><div class="vis-dial"><div class="dial" style="--p:86"><b>86</b></div></div></div>
+            </div>
+            <h3>Run it again</h3>
+            <p>Re-audit the same page and see how much your score moved.</p>
+          </li>
+        </ol>
+        <div class="cta">
+          <a class="btn btn-light" href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Add Audito to Chrome</a>
+          <span>Free, works in Chrome and Microsoft Edge.</span>
         </div>
       </div>
     </div>
@@ -115,9 +171,8 @@
   <section class="band" id="crawlers">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">What crawlers see</p>
         <h2>Your page looks great. Can Google see it?</h2>
-        <p class="muted">Sites built with React, Lovable, Bolt, v0 or Replit often send crawlers an almost empty page and fill it in later with JavaScript. Audito downloads the raw HTML and puts it next to the page you see, so you know in one click.</p>
+        <p>Sites built with React, Lovable, Bolt, v0 or Replit often send crawlers an almost empty page and fill it in later with JavaScript. Audito downloads the raw HTML and puts it next to the page you see, so you know in one click.</p>
       </div>
       <div class="compare">
         <figure>
@@ -138,99 +193,64 @@
   <section id="features">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">What you get</p>
         <h2>From diagnosis to fix, in one side panel</h2>
       </div>
-      <div class="cards">
-        <article class="card">
-          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-          <h3>One score, worst first</h3>
-          <p>A single score with the problems that hurt most at the top, so you know where to start.</p>
-        </article>
-        <article class="card">
-          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div>
-          <h3>Click to locate</h3>
-          <p>Click any issue and Audito scrolls to it on the page and outlines it. Click again for the next one.</p>
-        </article>
-        <article class="card">
-          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg></div>
-          <h3>Copy the fix</h3>
-          <p>Every issue explains how to fix it. Copy the fix as code, a prompt for your AI builder, or an editing note.</p>
-        </article>
-        <article class="card">
-          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div>
-          <h3>Content trust check</h3>
-          <p>Experience, evidence, who's behind the page and reader-first writing, with the top 3 fixes. Landing pages get proof checks instead.</p>
-        </article>
-        <article class="card">
-          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
-          <h3>Re-audit and see the change</h3>
-          <p>Fix something, run it again, and see how your score moved for the same page.</p>
-        </article>
-        <article class="card">
-          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
-          <h3>Everything else you'd expect</h3>
-          <p>Search basics, AI search access, structured data, Core Web Vitals measured in your browser, accessibility and images.</p>
-        </article>
+      <div class="spec">
+        <div><span class="n">01</span><h3>One score, worst first</h3><p>A single score with the problems that hurt most at the top, so you know where to start.</p></div>
+        <div><span class="n">02</span><h3>Click to locate</h3><p>Click any issue and Audito scrolls to it on the page and outlines it. Click again for the next one.</p></div>
+        <div><span class="n">03</span><h3>Copy the fix</h3><p>Every issue explains how to fix it. Copy the fix as code, a prompt for your AI builder, or an editing note.</p></div>
+        <div><span class="n">04</span><h3>Content trust check</h3><p>Experience, evidence, who's behind the page and reader-first writing, with the top 3 fixes. Landing pages get proof checks instead.</p></div>
+        <div><span class="n">05</span><h3>Re-audit and see the change</h3><p>Fix something, run it again, and see how your score moved for the same page.</p></div>
+        <div><span class="n">06</span><h3>Everything else you'd expect</h3><p>Search basics, AI search access, structured data, Core Web Vitals measured in your browser, accessibility and images.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="dark grid-bg" id="audience" style="--grid: rgba(169,179,230,.06)">
+  <section class="band" id="audience">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Made for how you work</p>
-        <h2>Pick one when you first open Audito</h2>
-        <p class="muted">It changes the wording and how fixes are written. Every check and every score stays the same for everyone.</p>
+        <h2>Made for how you work</h2>
+        <p>Pick one when you first open Audito. It changes the wording and how fixes are written. Every check and every score stays the same for everyone.</p>
       </div>
-      <div class="cards">
-        <article class="card">
+      <div class="trio">
+        <div>
           <h3>I build sites and apps</h3>
           <p>Plain English, no jargon. Fixes come as code snippets or a prompt to paste into Lovable, Bolt, v0, Cursor or your own editor.</p>
-        </article>
-        <article class="card">
+          <span class="look">Opens in the Blueprint look</span>
+        </div>
+        <div>
           <h3>I do SEO</h3>
           <p>Technical wording and recommendations, plus client-ready PDF reports with your own name or logo on Pro.</p>
-        </article>
-        <article class="card">
+          <span class="look">Opens in the Inspection look</span>
+        </div>
+        <div>
           <h3>I write content</h3>
           <p>Editing suggestions for your articles and drafts, with the content trust check front and centre.</p>
-        </article>
+          <span class="look">Opens in the Highlighter look</span>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="how">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">How it works</p>
-        <h2>Four clicks from problem to fix</h2>
-      </div>
-      <ol class="steps">
-        <li><h3>Open the side panel</h3><p>Click the Audito icon. The panel opens next to the page and follows the tab you're on.</p></li>
-        <li><h3>Run the audit</h3><p>One click. You get a score with the fixes that matter most at the top.</p></li>
-        <li><h3>Find and fix</h3><p>Click an issue to see it on the page, then copy the fix.</p></li>
-        <li><h3>Check again</h3><p>Re-audit and see your score change.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="band" id="privacy">
-    <div class="wrap">
-      <div class="section-head" style="margin-bottom:0">
-        <p class="eyebrow">Private by design</p>
+  <section id="privacy">
+    <div class="wrap privacy-row">
+      <div>
         <h2>Your pages never leave your device</h2>
-        <p class="muted">Every check runs in your browser. No account, no tracking, no servers of ours. Audito only talks to Gumroad when you activate Pro with a Gumroad key. <a href="privacy/">Read the privacy policy</a>.</p>
+        <p class="muted">Every check runs in your browser. <a href="privacy/">Read the privacy policy</a>.</p>
       </div>
+      <ul>
+        <li><strong>No account.</strong> Install it and run your first audit.</li>
+        <li><strong>No tracking.</strong> No analytics, no servers of ours.</li>
+        <li><strong>One exception.</strong> Audito only talks to Gumroad when you activate Pro with a Gumroad key.</li>
+      </ul>
     </div>
   </section>
 
-  <section id="pricing">
+  <section class="band" id="pricing">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Pricing</p>
         <h2>Free tells you everything that's wrong</h2>
-        <p class="muted">Pro gets it fixed faster, tracks your progress and makes it shareable.</p>
+        <p>Pro gets it fixed faster, tracks your progress and makes it shareable.</p>
       </div>
       <div class="pricing">
         <div class="plan">
@@ -262,7 +282,7 @@
     </div>
   </section>
 
-  <section class="band" id="faq">
+  <section id="faq">
     <div class="wrap">
       <div class="section-head"><h2>Questions</h2></div>
       <div class="faq">
@@ -291,6 +311,7 @@
   </section>
 
 </main>
+
 
 <footer class="site-footer">
   <div class="wrap">
