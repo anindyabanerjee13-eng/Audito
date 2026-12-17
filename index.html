@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Audito: SEO and AI search audit with fixes | Chrome extension</title>
-  <meta name="description" content="Audito audits any page for SEO, AI search and content trust in a Chrome side panel, then gives you the fix as code or an AI prompt. Runs 100% in your browser. Pro is $15 once.">
+  <title>Audito: find SEO and AI search issues, then fix them</title>
+  <meta name="description" content="Audit any page for SEO, AI search and content trust in a side panel, then copy the fix as code or an AI prompt. Runs 100% in your browser.">
   <link rel="canonical" href="https://anindyabanerjee13-eng.github.io/Audito/">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/audito-icon.svg" type="image/svg+xml">
@@ -12,7 +12,7 @@
   <meta name="theme-color" content="#2A3CB8">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Audito">
-  <meta property="og:title" content="Audito: SEO and AI search audit with fixes">
+  <meta property="og:title" content="Audito: find SEO and AI search issues, then fix them">
   <meta property="og:description" content="Other SEO extensions show you what's on the page. Audito tells you what to fix, and gives you the fix.">
   <meta property="og:url" content="https://anindyabanerjee13-eng.github.io/Audito/">
   <meta property="og:image" content="https://anindyabanerjee13-eng.github.io/Audito/assets/og.png">
@@ -31,10 +31,23 @@
     "image": "https://anindyabanerjee13-eng.github.io/Audito/assets/audito-icon-512.png",
     "softwareVersion": "2.6.0",
     "author": { "@type": "Person", "name": "Anindya Banerjee" },
+    "publisher": { "@id": "https://anindyabanerjee13-eng.github.io/Audito/#organization" },
     "offers": [
       { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
       { "@type": "Offer", "name": "Pro (lifetime)", "price": "15", "priceCurrency": "USD" }
     ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://anindyabanerjee13-eng.github.io/Audito/#organization",
+    "name": "Audito",
+    "url": "https://anindyabanerjee13-eng.github.io/Audito/",
+    "logo": "https://anindyabanerjee13-eng.github.io/Audito/assets/audito-icon-512.png",
+    "founder": { "@type": "Person", "name": "Anindya Banerjee" },
+    "sameAs": ["https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil"]
   }
   </script>
 </head>
@@ -49,6 +62,7 @@
       <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
+      <a href="about/">About</a>
       <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Add to Chrome</a>
     </nav>
   </div>
@@ -83,7 +97,7 @@
             <div class="sk w40"></div>
           </div>
           <div class="mock-panel" aria-hidden="true">
-            <div class="panel-head"><img src="assets/audito-lockup-on-light.svg" alt=""><span class="muted">Site</span></div>
+            <div class="panel-head"><img src="assets/audito-lockup-on-light.svg" alt="" width="68" height="18"><span class="muted">Site</span></div>
             <div class="score">
               <div class="dial" style="--p:58"><b>58</b></div>
               <div><strong>Needs work</strong><small>3 fixes matter most</small></div>
@@ -281,7 +295,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <span>Audito, made by Anindya Banerjee</span>
-    <nav aria-label="Footer">
+    <nav aria-label="Footer"><a href="about/">About</a><a href="about/#contact">Contact</a>
       <a href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Chrome Web Store</a>
       <a href="privacy/">Privacy</a>
       <a href="redeem/">AppSumo redemption</a>

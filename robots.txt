@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /redeem/
-
-Sitemap: https://anindyabanerjee13-eng.github.io/Audito/sitemap.xml
