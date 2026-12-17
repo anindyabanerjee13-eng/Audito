@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audito: SEO and AI search audit with fixes | Chrome extension</title>
+  <meta name="description" content="Audito audits any page for SEO, AI search and content trust in a Chrome side panel, then gives you the fix as code or an AI prompt. Runs 100% in your browser. Pro is $15 once.">
+  <link rel="canonical" href="https://anindyabanerjee13-eng.github.io/Audito/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/audito-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/audito-icon-512.png">
+  <meta name="theme-color" content="#2A3CB8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Audito">
+  <meta property="og:title" content="Audito: SEO and AI search audit with fixes">
+  <meta property="og:description" content="Other SEO extensions show you what's on the page. Audito tells you what to fix, and gives you the fix.">
+  <meta property="og:url" content="https://anindyabanerjee13-eng.github.io/Audito/">
+  <meta property="og:image" content="https://anindyabanerjee13-eng.github.io/Audito/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Audito",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome, Microsoft Edge",
+    "description": "Audito audits any page for SEO, AI search and content trust in a side panel, then gives you the fix as code, an AI prompt or an editing note. Runs 100% in your browser.",
+    "url": "https://anindyabanerjee13-eng.github.io/Audito/",
+    "image": "https://anindyabanerjee13-eng.github.io/Audito/assets/audito-icon-512.png",
+    "softwareVersion": "2.6.0",
+    "author": { "@type": "Person", "name": "Anindya Banerjee" },
+    "offers": [
+      { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
+      { "@type": "Offer", "name": "Pro (lifetime)", "price": "15", "priceCurrency": "USD" }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="Audito home"><img src="assets/audito-lockup-on-light.svg" alt="Audito" width="128" height="34"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Add to Chrome</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero grid-bg">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">SEO and AI search audit for Chrome and Edge</p>
+        <h1>Find what's holding your page back. Then fix it.</h1>
+        <p class="lede">Other SEO extensions show you what's on the page. Audito tells you what to fix, in what order, and hands you the fix.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Add to Chrome, it's free</a>
+          <a class="btn btn-secondary" href="#how">See how it works</a>
+        </div>
+        <p class="fine">Works in Chrome and Microsoft Edge. Every check runs in your browser. Pro is $15 once.</p>
+      </div>
+
+      <div class="mock brackets" role="img" aria-label="Audito's side panel next to a web page, showing a score of 58 and a flagged issue outlined on the page">
+        <div class="mock-bar"><i></i><i></i><i></i><span>yourproduct.com</span></div>
+        <div class="mock-body">
+          <div class="mock-page" aria-hidden="true">
+            <div class="sk h"></div>
+            <div class="sk w80 flag"></div>
+            <span class="flag-tag">1 of 3</span>
+            <div class="sk w60"></div>
+            <div class="sk img"></div>
+            <div class="sk"></div>
+            <div class="sk w80"></div>
+            <div class="sk w40"></div>
+          </div>
+          <div class="mock-panel" aria-hidden="true">
+            <div class="panel-head"><img src="assets/audito-lockup-on-light.svg" alt=""><span class="muted">Site</span></div>
+            <div class="score">
+              <div class="dial" style="--p:58"><b>58</b></div>
+              <div><strong>Needs work</strong><small>3 fixes matter most</small></div>
+            </div>
+            <div class="issue active"><span class="dot bad"></span><div><strong>Crawlers see an almost empty page</strong><br><span class="copy-fix">Copy fix</span></div></div>
+            <div class="issue"><span class="dot bad"></span><div>Title still has placeholder text</div></div>
+            <div class="issue"><span class="dot ok"></span><div>Statistic with no source</div></div>
+            <div class="issue"><span class="dot good"></span><div>AI search crawlers can reach this site</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="crawlers">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What crawlers see</p>
+        <h2>Your page looks great. Can Google see it?</h2>
+        <p class="muted">Sites built with React, Lovable, Bolt, v0 or Replit often send crawlers an almost empty page and fill it in later with JavaScript. Audito downloads the raw HTML and puts it next to the page you see, so you know in one click.</p>
+      </div>
+      <div class="compare">
+        <figure>
+          <div class="page-sketch empty"><code>&lt;div id="root"&gt;&lt;/div&gt;</code></div>
+          <figcaption><strong>Raw HTML.</strong> What some crawlers get before any JavaScript runs.</figcaption>
+        </figure>
+        <figure>
+          <div class="page-sketch" aria-hidden="true">
+            <div class="sk h"></div><div class="sk w80"></div><div class="sk w60"></div>
+            <div class="sk img"></div><div class="sk"></div><div class="sk w40"></div>
+          </div>
+          <figcaption><strong>After JavaScript.</strong> What you see in your browser.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What you get</p>
+        <h2>From diagnosis to fix, in one side panel</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>One score, worst first</h3>
+          <p>A single score with the problems that hurt most at the top, so you know where to start.</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div>
+          <h3>Click to locate</h3>
+          <p>Click any issue and Audito scrolls to it on the page and outlines it. Click again for the next one.</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg></div>
+          <h3>Copy the fix</h3>
+          <p>Every issue explains how to fix it. Copy the fix as code, a prompt for your AI builder, or an editing note.</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div>
+          <h3>Content trust check</h3>
+          <p>Experience, evidence, who's behind the page and reader-first writing, with the top 3 fixes. Landing pages get proof checks instead.</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+          <h3>Re-audit and see the change</h3>
+          <p>Fix something, run it again, and see how your score moved for the same page.</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+          <h3>Everything else you'd expect</h3>
+          <p>Search basics, AI search access, structured data, Core Web Vitals measured in your browser, accessibility and images.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark grid-bg" id="audience" style="--grid: rgba(169,179,230,.06)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Made for how you work</p>
+        <h2>Pick one when you first open Audito</h2>
+        <p class="muted">It changes the wording and how fixes are written. Every check and every score stays the same for everyone.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>I build sites and apps</h3>
+          <p>Plain English, no jargon. Fixes come as code snippets or a prompt to paste into Lovable, Bolt, v0, Cursor or your own editor.</p>
+        </article>
+        <article class="card">
+          <h3>I do SEO</h3>
+          <p>Technical wording and recommendations, plus client-ready PDF reports with your own name or logo on Pro.</p>
+        </article>
+        <article class="card">
+          <h3>I write content</h3>
+          <p>Editing suggestions for your articles and drafts, with the content trust check front and centre.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Four clicks from problem to fix</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Open the side panel</h3><p>Click the Audito icon. The panel opens next to the page and follows the tab you're on.</p></li>
+        <li><h3>Run the audit</h3><p>One click. You get a score with the fixes that matter most at the top.</p></li>
+        <li><h3>Find and fix</h3><p>Click an issue to see it on the page, then copy the fix.</p></li>
+        <li><h3>Check again</h3><p>Re-audit and see your score change.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="privacy">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:0">
+        <p class="eyebrow">Private by design</p>
+        <h2>Your pages never leave your device</h2>
+        <p class="muted">Every check runs in your browser. No account, no tracking, no servers of ours. Audito only talks to Gumroad when you activate Pro with a Gumroad key. <a href="privacy/">Read the privacy policy</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Pricing</p>
+        <h2>Free tells you everything that's wrong</h2>
+        <p class="muted">Pro gets it fixed faster, tracks your progress and makes it shareable.</p>
+      </div>
+      <div class="pricing">
+        <div class="plan">
+          <h3>Free</h3>
+          <div class="price">$0</div>
+          <ul>
+            <li>Every check, every score, every issue explained</li>
+            <li>Content trust check in full</li>
+            <li>Click to locate</li>
+            <li>One Copy fix per audit</li>
+            <li>Your last 3 audits</li>
+            <li>Copy the report as text</li>
+          </ul>
+          <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Add to Chrome</a>
+        </div>
+        <div class="plan pro brackets">
+          <h3>Pro</h3>
+          <div class="price">$15 <small>once, yours for life</small></div>
+          <ul>
+            <li>Unlimited Copy fix</li>
+            <li>A "Fix everything" prompt</li>
+            <li>Score history and before/after compare (50 audits)</li>
+            <li>PDF reports with your own name or logo</li>
+            <li>Markdown and CSV export</li>
+          </ul>
+          <a class="btn btn-primary" href="https://bananindya.gumroad.com/l/audito-pro">Get Audito Pro</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <div class="section-head"><h2>Questions</h2></div>
+      <div class="faq">
+        <details>
+          <summary>Does Audito send my pages anywhere?</summary>
+          <p>No. Every check runs in your browser and results are stored only in your browser. To compare raw HTML with the rendered page, Audito downloads the page, its robots.txt and llms.txt straight from the site you're checking, just as your browser would.</p>
+        </details>
+        <details>
+          <summary>Does it replace tools like Ahrefs or Detailed?</summary>
+          <p>No, and it isn't trying to. Those are great for backlinks, traffic and keywords. Audito sits next to them and focuses on what to fix on the page in front of you, and how.</p>
+        </details>
+        <details>
+          <summary>Is it based on Google's guidance?</summary>
+          <p>Audito's checks follow Google's published Search documentation, last reviewed in December 2026, and the sources are listed in Settings. Google doesn't publish what each core update changes, so Audito doesn't claim to match any specific update.</p>
+        </details>
+        <details>
+          <summary>Does it work in other languages?</summary>
+          <p>Yes, except the content trust, readability and filler checks, which work on English pages only.</p>
+        </details>
+        <details>
+          <summary>I bought Audito on AppSumo. How do I activate it?</summary>
+          <p>Go to the <a href="redeem/">AppSumo redemption page</a> for step-by-step instructions.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Audito, made by Anindya Banerjee</span>
+    <nav aria-label="Footer">
+      <a href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil">Chrome Web Store</a>
+      <a href="privacy/">Privacy</a>
+      <a href="redeem/">AppSumo redemption</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

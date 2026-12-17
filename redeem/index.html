@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redeem your AppSumo code | Audito</title>
+  <meta name="description" content="Activate Audito Pro with your AppSumo code in three steps.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/audito-icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#2A3CB8">
+  <link rel="preload" href="../assets/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="grid-bg">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="../" aria-label="Audito home"><img src="../assets/audito-lockup-on-light.svg" alt="Audito" width="128" height="34"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="../#features">Features</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="redeem">
+  <div class="wrap">
+    <div class="redeem-card brackets">
+      <div class="partner">
+        <img src="../assets/audito-icon.svg" alt="" width="30" height="30">
+        <span class="x">×</span>
+        <!-- Replace this text with AppSumo's approved logo from the partner portal: <img src="../assets/appsumo-logo.svg" alt="AppSumo"> -->
+        <span class="sumo">AppSumo</span>
+      </div>
+
+      <h1 style="font-size:clamp(1.9rem,4vw,2.5rem)">Welcome, Sumo-ling!</h1>
+      <p class="muted">Thanks for getting Audito Pro on AppSumo. Your code unlocks Pro for life. No account, no card, no sign-up.</p>
+
+      <label for="code"><strong>Your AppSumo code</strong></label>
+      <div class="code-field">
+        <input id="code" name="code" autocomplete="off" spellcheck="false" placeholder="AUDITO…" aria-describedby="codeMsg">
+        <button class="btn btn-secondary" id="copyBtn" type="button">Copy code</button>
+      </div>
+      <div class="code-msg" id="codeMsg" role="status" aria-live="polite"></div>
+
+      <ol class="redeem-steps">
+        <li>
+          <h3>Add Audito to your browser</h3>
+          <p>It's free on the Chrome Web Store and works in Chrome and Microsoft Edge. If you already have Audito, skip to step 2.</p>
+          <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/audito-seo-aeo-ai-content/cbnjcgfpgcedeefpbjiiemgbicflmkil" target="_blank" rel="noopener">Add Audito to Chrome</a>
+        </li>
+        <li>
+          <h3>Open the side panel</h3>
+          <p>Click the Audito icon in your toolbar. If you don't see it, click the puzzle-piece icon and pin Audito. On first open, pick how you work (you can skip this).</p>
+        </li>
+        <li>
+          <h3>Paste your code</h3>
+          <p>In the side panel, open Settings and find Audito Pro. Paste your code in the box and click Activate. You'll see "Pro activated".</p>
+          <p>You can also click any locked Pro action, choose "I have a license key or AppSumo code", and paste it there.</p>
+        </li>
+      </ol>
+
+      <div class="note">
+        Your code is checked inside your browser, so nothing is sent anywhere. Using Audito on another computer or browser? Activate it there with the same code.
+        Need help? Reply on the Audito questions tab on AppSumo and we'll help you out.
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Audito, made by Anindya Banerjee</span>
+    <nav aria-label="Footer"><a href="../">Home</a><a href="../privacy/">Privacy</a></nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var input = document.getElementById("code");
+  var msg = document.getElementById("codeMsg");
+  var copyBtn = document.getElementById("copyBtn");
+  var hashes = null;
+
+  // Same rules as the extension: letters and numbers only, AUDITO + 16 characters.
+  function norm(v) {
+    var k = String(v || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+    if (k.indexOf("AUDITO") !== 0 || k.length !== 22) return null;
+    return "AUDITO" + k.slice(6).replace(/O/g, "0").replace(/[IL]/g, "1");
+  }
+
+  // AppSumo's dynamic redemption adds the code to the end of the URL.
+  function codeFromUrl() {
+    var p = new URLSearchParams(location.search);
+    var c = p.get("code") || p.get("license") || p.get("coupon");
+    if (c) return c;
+    var m = decodeURIComponent(location.href).match(/AUDITO[A-Za-z0-9]{16}/i);
+    return m ? m[0] : "";
+  }
+
+  function hex(buf) {
+    return Array.prototype.map.call(new Uint8Array(buf), function (b) { return b.toString(16).padStart(2, "0"); }).join("");
+  }
+
+  function check() {
+    var code = norm(input.value);
+    msg.className = "code-msg";
+    if (!input.value.trim()) { msg.textContent = ""; return; }
+    if (!code) { msg.className = "code-msg err"; msg.textContent = "That doesn't look like an Audito code. It starts with AUDITO and has 22 letters and numbers."; return; }
+    if (!window.crypto || !crypto.subtle) { msg.textContent = "Looks right. Paste it into Audito to activate."; return; }
+    var load = hashes ? Promise.resolve(hashes) : fetch("codes.json").then(function (r) { return r.json(); }).then(function (a) { hashes = new Set(a); return hashes; });
+    load.then(function (set) {
+      return crypto.subtle.digest("SHA-256", new TextEncoder().encode("audito-appsumo-v1:" + code)).then(function (buf) {
+        if (set.has(hex(buf).slice(0, 24))) { msg.className = "code-msg ok"; msg.textContent = "Your code is valid. Copy it, then follow the steps below."; }
+        else { msg.className = "code-msg err"; msg.textContent = "We couldn't find that code. Copy it again from your AppSumo Products page."; }
+      });
+    }).catch(function () { msg.textContent = ""; });
+  }
+
+  copyBtn.addEventListener("click", function () {
+    var v = input.value.trim();
+    if (!v) { input.focus(); return; }
+    var done = function () { copyBtn.textContent = "Copied"; setTimeout(function () { copyBtn.textContent = "Copy code"; }, 1600); };
+    if (navigator.clipboard) navigator.clipboard.writeText(v).then(done, function () { input.select(); });
+    else { input.select(); document.execCommand("copy"); done(); }
+  });
+
+  input.addEventListener("input", check);
+  var fromUrl = codeFromUrl();
+  if (fromUrl) { input.value = norm(fromUrl) || fromUrl; check(); }
+})();
+</script>
+</body>
+</html>
